@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "questions": 5,
+  "answers": 10,
+  "generator_model": "recursive/flint-v1.1:free",
+  "generator_temperature": 0.2,
+  "judge_model": "nvidia/nemotron-3.5-lightning:free",
+  "judge_temperature": 0,
+  "baseline": {
+    "score": 2,
+    "accuracy_pct": 40,
+    "abstentions": 3,
+    "tokens": 9528
+  },
+  "graphrag": {
+    "score": 5,
+    "accuracy_pct": 100,
+    "tokens": 3604,
+    "q3_context_caveat": true
+  },
+  "judge_tokens": 8437,
+  "accuracy_change_percentage_points": 60,
+  "token_reduction_pct": 62.17,
+  "places": 437,
+  "categories": 6,
+  "locations": 5,
+  "nodes": 448,
+  "type_of": 437,
+  "located_at": 437,
+  "similar_to": 31895,
+  "relationships": 32769,
+  "community_coverage_pct": 100,
+  "weighted_communities": 5,
+  "category_purity_pct": 96.57,
+  "cost_usd_reported": 0,
+  "scope": "5 fixed test cases; not general accuracy; accuracy judged against gold, groundedness not independently scored."
+}

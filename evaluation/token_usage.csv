@@ -1,0 +1,16 @@
+question_id,method,model,prompt_tokens,completion_tokens,total_tokens,cost_usd
+Q1,baseline,recursive/flint-v1.1:free,80,418,498,0
+Q1,graphrag,recursive/flint-v1.1:free,103,62,165,0
+Q1,judge,nvidia/nemotron-3.5-lightning:free,159,769,928,0
+Q2,baseline,recursive/flint-v1.1:free,82,1187,1269,0
+Q2,graphrag,recursive/flint-v1.1:free,105,202,307,0
+Q2,judge,nvidia/nemotron-3.5-lightning:free,167,1344,1511,0
+Q3,baseline,recursive/flint-v1.1:free,121,6072,6193,0
+Q3,graphrag,recursive/flint-v1.1:free,249,1671,1920,0
+Q3,judge,nvidia/nemotron-3.5-lightning:free,408,2263,2671,0
+Q4,baseline,recursive/flint-v1.1:free,99,1072,1171,0
+Q4,graphrag,recursive/flint-v1.1:free,127,286,413,0
+Q4,judge,nvidia/nemotron-3.5-lightning:free,237,1698,1935,0
+Q5,baseline,recursive/flint-v1.1:free,108,289,397,0
+Q5,graphrag,recursive/flint-v1.1:free,297,502,799,0
+Q5,judge,nvidia/nemotron-3.5-lightning:free,314,1078,1392,0

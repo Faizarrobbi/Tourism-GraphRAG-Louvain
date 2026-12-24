@@ -1,0 +1,6 @@
+question_id,methodA,scoreA,methodB,scoreB,judge_model,api_error,notes_summary
+Q1,Baseline,1,GraphRAG,1,nvidia/nemotron-3.5-lightning:free,,Keduanya menjawab Jakarta dengan benar. | Keduanya menjawab Jakarta dengan benar.
+Q2,GraphRAG,1,Baseline,1,nvidia/nemotron-3.5-lightning:free,,Jawaban baseline menyebut Budaya sesuai gold. | Jawaban GraphRAG menyebut Budaya sesuai gold.
+Q3,Baseline,0,GraphRAG,1,nvidia/nemotron-3.5-lightning:free,,"Tidak memberikan lima destinasi; skor 0 (abstention, bukan halusinasi). | Lima destinasi, rating dan urutan tepat. Kategori acuan hanya diasumsikan."
+Q4,GraphRAG,1,Baseline,0,nvidia/nemotron-3.5-lightning:free,,"Tidak memberikan lokasi/jumlah tanpa data; skor 0 (abstention). | Jakarta, 29 destinasi sesuai gold."
+Q5,Baseline,0,GraphRAG,1,nvidia/nemotron-3.5-lightning:free,,"Tidak memberikan komunitas dan nilai tanpa data; skor 0 (abstention). | Wisata Religi, Rp588.24 dan rating 4.71 sesuai gold."

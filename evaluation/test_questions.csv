@@ -1,0 +1,6 @@
+question_id,type,strategy,question,ground_truth
+Q1,Fakta satu hop,Location Retrieval,Di kota mana Monumen Nasional berada?,Jakarta
+Q2,Fakta satu hop,Category Retrieval,Monumen Nasional termasuk kategori wisata apa?,Budaya
+Q3,Multi-hop 2 hop,Multi-hop Retrieval,"Apa lima destinasi wisata dengan kategori yang sama dengan Monumen Nasional dan rating tertinggi, selain Monumen Nasional? Jika rating sama, urutkan berdasarkan harga terendah lalu nama secara alfabetis.","Freedom Library (5.0), Kauman Pakualaman Yogyakarta (5.0), Galeri Indonesia Kaya (4.8), Balai Kota Surabaya (4.7), Jalan Braga (4.7)."
+Q4,Multi-hop 2 hop,Similarity Retrieval,"Kota apa saja yang memiliki destinasi dengan skor similarity 7 terhadap Monumen Nasional, dan berapa jumlahnya per kota?","Jakarta, 29 destinasi."
+Q5,Perbandingan,Community Comparison,Komunitas wisata manakah yang memiliki rata-rata harga tiket terendah dan rata-rata rating tertinggi? Sebutkan nilainya.,Wisata Religi. Rata-rata harga tiket terendah Rp588.24 dan rata-rata rating tertinggi 4.71.
