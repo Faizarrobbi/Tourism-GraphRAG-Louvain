@@ -1,0 +1,33 @@
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+**/secrets/
+**/credentials*
+config/parameters.local.cypher
+config/local.cypher
+# Raw dataset and instances
+data/*.csv
+data/*.zip
+*.dump
+*.backup
+*.tar
+*.db
+neo4j.conf
+logs/
+plugins/
+databases/
+transactions/
+import/
+# Local runtime
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
