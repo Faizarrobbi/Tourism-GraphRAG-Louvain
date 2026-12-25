@@ -1,0 +1,22 @@
+{
+  "Q1": {
+    "baseline": "The answer correctly identifies Jakarta as the location of Monumen Nasional and includes the common abbreviation Monas. It fully and accurately answers the question without errors or omissions.",
+    "graphrag": "The answer directly and correctly states that Monumen Nasional is located in Jakarta, perfectly matching the ground truth. It is concise and fully answers the question."
+  },
+  "Q2": {
+    "baseline": "Jawaban B juga menyamakan kategori dengan ground truth \"Budaya\" sambil merespons konteks pertanyaan \"kategori wisata apa\". Isi faktanya tepat dan lengkap, tidak ada bagian yang salah atau tidak relevan.",
+    "graphrag": "Jawaban A secara langsung menyamakan kategori dengan ground truth \"Budaya\". Tambahan frasa \"berdasarkan konteks dataset\" tidak mengubah fakta utama yang benar dan tidak bertentangan dengan kunci jawaban."
+  },
+  "Q3": {
+    "baseline": "Answer A incorrectly claims the information cannot be determined without an external dataset, despite the ground truth explicitly providing the five correct destinations matching all question criteria (ratings, tie-breaking order). It fails to reference or utilize the given ground truth and produces an invalid determination of impossibility.",
+    "graphrag": "Answer B correctly matches the ground truth exactly: it lists the five destinations (Freedom Library 5.0, Kauman Pakualaman Yogyakarta 5.0, Galeri Indonesia Kaya 4.8, Balai Kota Surabaya 4.7, Jalan Braga 4.7) with proper rating ordering and alphabetical tie-breaking for equal ratings (F before K, B before J). It also reasonably addresses the category constraint by noting the assumed 'Budaya' classification since Monumen Nasional is absent from the dataset context."
+  },
+  "Q4": {
+    "baseline": "Jawaban B dinilai salah (0) karena secara faktual ground truth telah menyediakan informasi yang diperlukan ('Jakarta, 29 destinasi'). Jawaban B mengklaim informasi tidak dapat ditentukan, yang bertentangan dengan data ground truth yang diberikan. Hal ini bukanlah jawaban 'tidak terjawab' karena konteks sudah lengkap, melainkan jawaban yang salah mengabaikan fakta yang ada.",
+    "graphrag": "Jawaban A sepenuhnya sesuai dengan ground truth 'Jakarta, 29 destinasi'. Jawaban tersebut secara tepat menyebutkan kota Jakarta yang memiliki skor similarity 7, serta jumlah destinasi sebanyak 29. Tidak ada ketidaksesuaian dengan pertanyaan dan ground truth."
+  },
+  "Q5": {
+    "baseline": "Contradicts the provided ground truth. The question and ground truth already contain the necessary information (Wisata Religi, Rp588.24, 4.71), so claiming it is undetermined is incorrect.",
+    "graphrag": "Directly matches the ground truth. Correctly identifies 'Wisata Religi' as the community and provides the exact average ticket price (Rp588.24) and average rating (4.71)."
+  }
+}

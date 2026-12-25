@@ -1,0 +1,3 @@
+﻿configuration,n,exact_matches,em_pct,judge_correct,accuracy_pct
+baseline,5,0,0.0,2,40.0
+graphrag,5,0,0.0,5,100.0
